@@ -1,0 +1,55 @@
+body{
+    text-align: center;
+    font-family: 'Happy Monkey',cursive;
+    color: #ffffff;
+    background:#a2d2ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+     position: relative;
+     top: -350px ;
+}
+h4,h2{
+    position: relative;
+    top: -80px;
+}
+h1,h2,h4{
+    text-shadow: 0px -10px 10px black;
+}
+#bday-age,#bday-date{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 10px 0 10px 0;
+}
+#bff-img{
+    width: 150px;
+    border-radius: 50%;
+    border:6px solid pink ;
+  object-fit: cover;
+  margin: 100px; 
+}
+#header{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+}
+.gift-section{
+    margin-top: 100px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+.gift-img{
+   margin: 0 auto;
+   width: 400px;
+   height: 400px;
+   border: 6px solid white;
+   background-image: url("gift.webp");
+   background-size: cover;
+}
+.gift-img:hover{
+    background-image:url("giphy\ \(1\).gif");
+}
